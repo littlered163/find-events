@@ -1,6 +1,6 @@
 ---
 name: find-events
-description: Discover, evaluate, and recommend worthwhile events using user profiles and evolving watchlists. Use when the user asks to find upcoming activities, build an event digest, judge whether an event is worth attending, monitor event sources, create a weekly/daily push, or update preferences for events across technology, AI, builder circles, side hustles, art, culture, concerts, book clubs, markets, self-exploration, therapy-adjacent workshops, city life, or social activities.
+description: Discover, evaluate, and recommend worthwhile events using user profiles and evolving watchlists. Use when the user asks to find upcoming activities, build an event digest, judge whether an event is worth attending, monitor event sources, create a weekly/daily push, or update preferences for events across technology, AI, developer/building activities, side hustles, art, culture, concerts, book clubs, markets, self-exploration, therapy-adjacent workshops, city life, or social activities.
 ---
 
 # FindEvents
@@ -50,18 +50,29 @@ For source tiers and seed watchlists, read `references/watchlist-strategy.md`. F
 
 ## Categories
 
-Use categories as decision aids, not rigid taxonomy. Good default groups:
+Use categories as user-facing decision aids, not rigid taxonomy. Prefer clear activity themes:
 
-- 前沿科技 / Builder
-- 副业 / 商业机会
-- AI 创作 / 线上实践
-- 艺术 / 审美输入
-- 文化 / 个人学习
-- 读书会 / 观点输入
-- 心理探索 / 自我表达
+- 科技与创新
+- AI 与开发者实践
+- 创业 / 副业 / 商业
+- 艺术展览 / 设计
+- 文化讲座 / 读书会
+- 心理 / 自我探索
 - 市集 / 城市生活
-- 演出 / 放映 / 情绪能量
-- 社交 / 圈层入口
+- 演出 / 放映 / 音乐
+- 运动 / 户外 / 身体体验
+- 亲子 / 教育
+
+Add optional value tags only when useful:
+
+- 社交交流
+- 个人学习
+- 放松充电
+- 作品产出
+- 灵感素材
+- 职业机会
+
+Do not use vague internal labels such as "圈层入口" in user-facing output. If the real value is meeting relevant people, say "适合认识同方向的人" or use the tag "社交交流".
 
 ## Event Fit Rules
 

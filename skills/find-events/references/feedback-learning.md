@@ -21,7 +21,7 @@ Negative:
 Correction:
 
 - If the user corrects a keyword, update immediately. Example: "vibe coding, not ICPC" means stop using ICPC unless explicitly requested and add vibe coding/build night/shipathon/AI builder.
-- If the user says categories are too narrow, broaden them. Example: replace "AI coding" with "前沿科技 / Builder".
+- If the user says categories are too narrow, broaden them. Example: replace "AI coding" with "科技与创新" or "AI 与开发者实践" depending on the event.
 - If the user says duplicate activities should merge, add a consolidation rule.
 
 ## Persistence Notes
