@@ -1,6 +1,8 @@
 ---
 name: find-events
 description: Discover, evaluate, and recommend worthwhile events using user profiles and evolving watchlists. Use when the user asks to find upcoming activities, build an event digest, judge whether an event is worth attending, monitor event sources, create a weekly/daily push, or update preferences for events across technology, AI, developer/building activities, side hustles, art, culture, concerts, book clubs, markets, self-exploration, therapy-adjacent workshops, city life, or social activities.
+metadata:
+  version: "0.1.0"
 ---
 
 # FindEvents
