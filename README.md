@@ -1,8 +1,8 @@
 # FindEvents / 活动发现助手
 
-FindEvents is a Codex skill for discovering worthwhile events from an evolving watchlist.
+FindEvents is an agent skill for discovering worthwhile events from an evolving watchlist.
 
-FindEvents 是一个 Codex skill，用来基于可进化的 Watchlist，发现、筛选并推荐值得参加的活动。
+FindEvents 是一个面向 AI agent 的活动发现 skill，用来基于可进化的 Watchlist，发现、筛选并推荐值得参加的活动。
 
 ## What It Does / 它能做什么
 
@@ -35,6 +35,36 @@ It can help with requests like:
 FindEvents is not meant to be a generic event search engine. It should recommend events that are actionable and personally relevant.
 
 FindEvents 不是普通活动搜索引擎。它的重点不是“搜到很多”，而是推荐真正适合用户、能行动的活动。
+
+## Compatibility / 兼容性
+
+The core skill is platform-neutral:
+
+核心 skill 是平台中立的：
+
+```text
+skills/find-events/SKILL.md
+skills/find-events/references/
+```
+
+Any agent that can read Markdown instructions and bundled reference files can adapt these files.
+
+任何能读取 Markdown 指令和引用文件的 agent，都可以适配这套内容。
+
+The `agents/openai.yaml` file is OpenAI/Codex-specific metadata. It is safe for other agents to ignore it, or to translate it into their own metadata format.
+
+`agents/openai.yaml` 是 OpenAI/Codex 使用的元数据。其他 agent 可以忽略它，也可以把它转换成自己的元数据格式。
+
+Suggested compatibility model:
+
+建议的兼容方式：
+
+- Codex / OpenAI agents: use `SKILL.md`, `references/`, and `agents/openai.yaml`.
+- Codex / OpenAI agents：使用 `SKILL.md`、`references/` 和 `agents/openai.yaml`。
+- Claude Code, Trae Code, and other coding agents: use `SKILL.md` and `references/` as the source of truth; add a local adapter only if that agent requires one.
+- Claude Code、Trae Code 以及其他 coding agents：以 `SKILL.md` 和 `references/` 为准；如果该 agent 需要专属格式，再添加本地适配文件。
+- Generic LLM agents: load `SKILL.md` first, then read only the relevant files in `references/`.
+- 通用 LLM agents：先加载 `SKILL.md`，再按任务需要读取 `references/` 中的相关文件。
 
 ## Skill Location / Skill 位置
 
@@ -70,9 +100,9 @@ Clone this repository:
 git clone https://github.com/<your-name>/find-events.git
 ```
 
-Then copy or symlink `skills/find-events` into your Codex skills directory.
+Then copy or symlink `skills/find-events` into your agent's skills directory. For Codex, use the Codex skills directory.
 
-然后把 `skills/find-events` 复制或软链接到你的 Codex skills 目录。
+然后把 `skills/find-events` 复制或软链接到你的 agent skills 目录。对于 Codex，放到 Codex skills 目录即可。
 
 macOS / Linux:
 
@@ -86,9 +116,9 @@ Windows:
 C:\Users\<you>\.codex\skills\find-events
 ```
 
-Restart or reload Codex so the skill can be discovered.
+Restart or reload your agent so the skill can be discovered.
 
-重启或刷新 Codex，让它发现这个 skill。
+重启或刷新你的 agent，让它发现这个 skill。
 
 ## Public Watchlist / 公共预置 Watchlist
 
