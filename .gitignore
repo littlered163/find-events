@@ -1,0 +1,16 @@
+.DS_Store
+Thumbs.db
+
+# Local user data should stay private.
+data/
+
+# Local editor and agent state.
+.vscode/
+.idea/
+.agents/
+.codex/
+
+# Logs and temporary files.
+*.log
+tmp/
+temp/

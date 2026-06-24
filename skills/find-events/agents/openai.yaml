@@ -1,0 +1,4 @@
+interface:
+  display_name: "FindEvents"
+  short_description: "Discover and judge worthwhile events from evolving watchlists."
+  default_prompt: "Use $find-events to find worthwhile upcoming events for my city, interests, and current goals."

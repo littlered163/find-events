@@ -1,0 +1,826 @@
+# Public seed watchlist for FindEvents.
+# This file is versioned with the skill and should contain default sources useful
+# to many users. Store personal preferences and user-specific sources elsewhere.
+
+version: 0.1.0
+updated: 2026-06-24
+
+sources:
+  - id: waytoagi-events
+    name: WaytoAGI Events
+    categories: [frontier_tech, ai, builder, hackathon, ai_creation]
+    coverage: [national, online]
+    access_method: web
+    priority: high
+    status: trusted
+    notes: AI and builder event aggregator; useful for hackathons, AI creative challenges, OPC/agent skills, and developer activities.
+
+  - id: luma
+    name: Luma
+    categories: [frontier_tech, ai, builder, startup, community, online]
+    coverage: [national, global, online]
+    access_method: web
+    priority: high
+    status: active
+    notes: Strong for builder communities, AI meetups, hackathons, workshops, and international/online events.
+
+  - id: huodongxing
+    name: 活动行
+    categories: [frontier_tech, business, book_club, workshop, city_life, learning]
+    coverage: [national, online]
+    access_method: web
+    priority: high
+    status: active
+    notes: Broad Chinese event platform; useful for structured time/place data but requires filtering for marketing-heavy events.
+
+  - id: douban-events
+    name: 豆瓣同城
+    categories: [art, exhibition, book_club, screening, market, music, city_life]
+    coverage: [national]
+    access_method: web_or_browser
+    priority: high
+    status: candidate
+    notes: Important for cultural, book, screening, market, and niche city events; may require browser access or anti-scraping handling.
+
+  - id: imuseum
+    name: iMuseum / 每日环球展览
+    categories: [art, exhibition, museum, culture]
+    coverage: [national, global]
+    access_method: web_or_app
+    priority: high
+    status: candidate
+    notes: Exhibition aggregator; should be checked before individual museums when looking for art/culture events.
+
+  - id: showstart
+    name: 秀动
+    categories: [music, livehouse, performance, city_life]
+    coverage: [national]
+    access_method: web_or_app
+    priority: high
+    status: active
+    notes: Music and livehouse platform; useful for smaller performances and emotional-energy events.
+
+  - id: damai
+    name: 大麦
+    categories: [concert, performance, exhibition, theater, city_life]
+    coverage: [national]
+    access_method: web_or_app
+    priority: medium
+    status: active
+    notes: Large ticketing platform; strong for concerts and commercial performances, less strong for small community activities.
+
+  - id: maoyan
+    name: 猫眼
+    categories: [concert, performance, theater, comedy, film]
+    coverage: [national]
+    access_method: web_or_app
+    priority: medium
+    status: active
+    notes: Ticketing source for shows and performances.
+
+  - id: piaoxingqiu
+    name: 票星球
+    categories: [concert, performance, music, theater]
+    coverage: [national]
+    access_method: web_or_app
+    priority: medium
+    status: candidate
+    notes: Ticketing source to cross-check concerts and performances.
+
+  - id: chumengwan
+    name: 粗门玩
+    categories: [city_life, market, local_experience, small_fun]
+    coverage: [national]
+    access_method: mini_program_or_user_share
+    priority: high
+    status: candidate
+    notes: Light city-life source; use shared cards/screenshots or H5 links when available.
+
+  - id: xiaoluobo
+    name: 小萝卜
+    categories: [city_life, market, local_experience, small_fun]
+    coverage: [national]
+    access_method: mini_program_or_user_share
+    priority: high
+    status: candidate
+    notes: Light city-life and local activity source; use shared cards/screenshots or H5 links when available.
+
+  - id: the-beijinger
+    name: The Beijinger Events
+    categories: [art, exhibition, books, film, community, food, city_life]
+    coverage: [beijing]
+    access_method: web
+    priority: medium
+    status: active
+    notes: Beijing-focused English-language city event source; useful for art, community, film, food, and expat-friendly events.
+
+  - id: ucca
+    name: UCCA
+    categories: [art, exhibition, culture]
+    coverage: [beijing, shanghai, beidaihe]
+    access_method: official_site
+    priority: high
+    status: trusted
+    notes: High-quality contemporary art institution; good for exhibition bundles and public programs.
+
+  - id: national-museum-of-china
+    name: 中国国家博物馆
+    categories: [museum, culture, exhibition, learning]
+    coverage: [beijing]
+    access_method: official_site
+    priority: high
+    status: trusted
+    notes: High-quality cultural exhibitions; bundle same-venue shows into a half-day route.
+
+  - id: namoc
+    name: 中国美术馆
+    categories: [art, exhibition, culture]
+    coverage: [beijing]
+    access_method: official_site
+    priority: high
+    status: active
+    notes: Major Beijing art institution; check for current exhibitions.
+
+  - id: mwoods
+    name: 木木美术馆
+    categories: [art, exhibition, culture]
+    coverage: [beijing]
+    access_method: official_site
+    priority: medium
+    status: active
+    notes: Contemporary art source; site may need custom parsing.
+
+  - id: x-museum
+    name: X 美术馆
+    categories: [art, exhibition, culture]
+    coverage: [beijing]
+    access_method: official_site
+    priority: medium
+    status: active
+    notes: Contemporary art source; site may need custom parsing.
+
+  - id: red-brick-art-museum
+    name: 红砖美术馆
+    categories: [art, exhibition, culture]
+    coverage: [beijing]
+    access_method: official_site
+    priority: medium
+    status: active
+    notes: Beijing art institution; SSL/site access may require browser or alternate fetch.
+
+  - id: one-way-space
+    name: 单向空间
+    categories: [book_club, talk, culture, learning]
+    coverage: [beijing, national]
+    access_method: official_site_or_wechat
+    priority: high
+    status: candidate
+    notes: Bookstore/culture events; often need WeChat or platform cross-check.
+
+  - id: pageone
+    name: PAGEONE
+    categories: [book_club, talk, culture, city_life]
+    coverage: [beijing, national]
+    access_method: official_site_or_wechat
+    priority: medium
+    status: candidate
+    notes: Bookstore events and cultural talks.
+
+  - id: citic-bookstore
+    name: 中信书店
+    categories: [book_club, talk, culture, learning]
+    coverage: [national]
+    access_method: official_site_or_wechat
+    priority: medium
+    status: candidate
+    notes: Bookstore talks and signing events.
+
+  - id: sanlian-taofen
+    name: 三联韬奋书店
+    categories: [book_club, talk, culture]
+    coverage: [beijing, national]
+    access_method: official_site_or_wechat
+    priority: medium
+    status: candidate
+    notes: Book and culture events.
+
+  - id: jiandanxinli
+    name: 简单心理
+    categories: [self_exploration, psychology, workshop]
+    coverage: [national, online]
+    access_method: official_site_or_wechat
+    priority: medium
+    status: candidate
+    notes: Psychology and self-exploration source; filter sales funnels and course conversion.
+
+  - id: knowyourself
+    name: KnowYourself
+    categories: [self_exploration, psychology, relationship, workshop]
+    coverage: [national, online]
+    access_method: official_site_or_wechat
+    priority: medium
+    status: candidate
+    notes: Psychology/self-exploration content and events; confirm specific event details.
+
+  - id: yixinli
+    name: 壹心理
+    categories: [self_exploration, psychology, workshop]
+    coverage: [national, online]
+    access_method: official_site_or_wechat
+    priority: medium
+    status: candidate
+    notes: Psychology/self-exploration source; filter marketing-heavy courses.
+
+  - id: byte-ai-ecosystem
+    name: 字节系 AI 活动源
+    categories: [frontier_tech, ai_creation, ai_agent, developer, challenge]
+    coverage: [national, online]
+    access_method: official_sites_or_wechat
+    priority: high
+    status: candidate
+    notes: Track Doubao, Coze, Volcano Engine, Jimeng, CapCut/Jianying, MarsCode, Trae, and Douyin creator activities.
+
+  - id: alibaba-ai-ecosystem
+    name: 阿里 AI 活动源
+    categories: [frontier_tech, ai, developer, challenge]
+    coverage: [national, online]
+    access_method: official_sites_or_developer_community
+    priority: high
+    status: candidate
+    notes: Track Qwen, Tongyi Lingma, ModelScope, and Alibaba Cloud developer events.
+
+  - id: baidu-ai-ecosystem
+    name: 百度 AI 活动源
+    categories: [frontier_tech, ai, developer, challenge]
+    coverage: [national, online]
+    access_method: official_sites_or_developer_community
+    priority: medium
+    status: candidate
+    notes: Track Wenxin, Qianfan, AI Studio, and PaddlePaddle events.
+
+  - id: tencent-ai-ecosystem
+    name: 腾讯 AI 活动源
+    categories: [frontier_tech, ai, developer, challenge]
+    coverage: [national, online]
+    access_method: official_sites_or_developer_community
+    priority: medium
+    status: candidate
+    notes: Track Hunyuan, Tencent Cloud AI, CodeBuddy, and developer community events.
+
+  - id: opencircle-opc-botlearn
+    name: OPC / BotLearn / Agent Skills
+    categories: [frontier_tech, ai_agent, builder, challenge]
+    coverage: [national, online]
+    access_method: web_or_wechat
+    priority: high
+    status: candidate
+    notes: Important for agent skills, OPC, and builder/developer competitions.
+
+  - id: devpost
+    name: Devpost
+    categories: [frontier_tech, hackathon, builder, developer, challenge]
+    coverage: [global, online]
+    access_method: web
+    priority: high
+    status: active
+    notes: Global hackathon aggregator; useful for online AI and developer competitions.
+
+  - id: product-hunt
+    name: Product Hunt
+    categories: [frontier_tech, startup, indie_hacker, launch, builder]
+    coverage: [global, online]
+    access_method: web
+    priority: medium
+    status: active
+    notes: Not an event platform, but useful for launches, builder communities, and product demo signals.
+
+  - id: github-events
+    name: GitHub Events
+    categories: [frontier_tech, open_source, developer, community]
+    coverage: [global, online]
+    access_method: web
+    priority: medium
+    status: candidate
+    notes: Useful for open-source, developer, and community event discovery.
+
+  - id: huggingface-events
+    name: Hugging Face Events
+    categories: [frontier_tech, ai, open_source, developer, workshop]
+    coverage: [global, online]
+    access_method: web
+    priority: medium
+    status: candidate
+    notes: AI/open-source events, workshops, and community challenges.
+
+  - id: kaggle-competitions
+    name: Kaggle Competitions
+    categories: [frontier_tech, ai, data_science, challenge, online]
+    coverage: [global, online]
+    access_method: web
+    priority: medium
+    status: active
+    notes: Data and AI competition source; less social, but useful for practice and portfolio building.
+
+  - id: modelscope
+    name: 魔搭 ModelScope
+    categories: [frontier_tech, ai, open_source, developer, challenge]
+    coverage: [national, online]
+    access_method: web_or_developer_community
+    priority: high
+    status: candidate
+    notes: Chinese AI model/community platform; track challenges, workshops, and developer activities.
+
+  - id: juejin-events
+    name: 掘金活动
+    categories: [frontier_tech, developer, workshop, career, community]
+    coverage: [national, online]
+    access_method: web
+    priority: medium
+    status: candidate
+    notes: Developer community events and technical workshops.
+
+  - id: segmentfault-events
+    name: SegmentFault 活动
+    categories: [frontier_tech, developer, workshop, community]
+    coverage: [national, online]
+    access_method: web
+    priority: medium
+    status: candidate
+    notes: Developer community and tech event source.
+
+  - id: csdn-events
+    name: CSDN 活动
+    categories: [frontier_tech, developer, ai, workshop]
+    coverage: [national, online]
+    access_method: web
+    priority: low
+    status: candidate
+    notes: Broad developer event source; filter carefully for promotional content.
+
+  - id: geekpark
+    name: 极客公园
+    categories: [frontier_tech, startup, ai, product, business]
+    coverage: [national, online]
+    access_method: official_site_or_wechat
+    priority: high
+    status: active
+    notes: Technology, product, and startup events; good for trend and builder-circle discovery.
+
+  - id: founder-park
+    name: Founder Park
+    categories: [startup, frontier_tech, business, founder, community]
+    coverage: [national, online]
+    access_method: official_site_or_wechat
+    priority: high
+    status: candidate
+    notes: Founder/startup community source; useful for entrepreneurial and builder events.
+
+  - id: machines-heart
+    name: 机器之心
+    categories: [frontier_tech, ai, research, industry]
+    coverage: [national, online]
+    access_method: official_site_or_wechat
+    priority: high
+    status: active
+    notes: AI research and industry event source; useful for conferences, forums, and technical talks.
+
+  - id: qbitai
+    name: 量子位
+    categories: [frontier_tech, ai, industry, startup]
+    coverage: [national, online]
+    access_method: official_site_or_wechat
+    priority: medium
+    status: active
+    notes: AI news and event signal source; cross-check event details.
+
+  - id: baai
+    name: 智源 / BAAI
+    categories: [frontier_tech, ai, research, workshop, forum]
+    coverage: [beijing, national, online]
+    access_method: official_site_or_wechat
+    priority: high
+    status: trusted
+    notes: Strong AI research and industry source; high-quality but may skew academic.
+
+  - id: innoway
+    name: 中关村创业大街 / Innoway
+    categories: [startup, business, frontier_tech, founder, community]
+    coverage: [beijing]
+    access_method: official_site_or_wechat
+    priority: medium
+    status: candidate
+    notes: Startup and entrepreneurial events in Beijing.
+
+  - id: tsinghua-xlab
+    name: 清华 x-lab
+    categories: [startup, frontier_tech, founder, student, demo_day]
+    coverage: [beijing, online]
+    access_method: official_site_or_wechat
+    priority: medium
+    status: candidate
+    notes: Entrepreneurship and innovation events; useful for founder and student-builder circles.
+
+  - id: gdg
+    name: Google Developer Groups
+    categories: [developer, frontier_tech, ai, workshop, community]
+    coverage: [national, global, online]
+    access_method: official_site_or_luma_or_meetup
+    priority: medium
+    status: active
+    notes: Developer meetups and workshops; filter by city.
+
+  - id: kaiyuanshe
+    name: 开源社
+    categories: [open_source, developer, community, frontier_tech]
+    coverage: [national, online]
+    access_method: official_site_or_wechat
+    priority: medium
+    status: active
+    notes: Open-source community events.
+
+  - id: meetup
+    name: Meetup
+    categories: [community, developer, startup, language, city_life]
+    coverage: [global, national, online]
+    access_method: web_or_app
+    priority: medium
+    status: active
+    notes: Useful for city meetups, tech groups, language exchanges, and niche communities; coverage varies by city.
+
+  - id: eventbrite
+    name: Eventbrite
+    categories: [community, business, workshop, concert, city_life]
+    coverage: [global, online]
+    access_method: web
+    priority: medium
+    status: active
+    notes: Global event platform; useful mainly for international/online events or expat communities in China.
+
+  - id: artexb
+    name: 艺术中国 / 展览信息源
+    categories: [art, exhibition, culture]
+    coverage: [national]
+    access_method: web_or_search
+    priority: medium
+    status: candidate
+    notes: Use as a general art exhibition signal source; verify against official venue pages.
+
+  - id: artrabbit
+    name: ArtRabbit
+    categories: [art, exhibition, gallery, culture]
+    coverage: [global]
+    access_method: web
+    priority: medium
+    status: candidate
+    notes: International art exhibition aggregator; useful for gallery and contemporary art leads.
+
+  - id: ocula
+    name: Ocula
+    categories: [art, gallery, exhibition, contemporary_art]
+    coverage: [global]
+    access_method: web
+    priority: medium
+    status: candidate
+    notes: Gallery and contemporary art listings; useful for high-quality art leads in major cities.
+
+  - id: artsy
+    name: Artsy
+    categories: [art, gallery, exhibition, contemporary_art]
+    coverage: [global]
+    access_method: web
+    priority: low
+    status: candidate
+    notes: Art and gallery exhibition source; verify local dates and locations.
+
+  - id: artforum-guide
+    name: Artforum Guide
+    categories: [art, gallery, exhibition, contemporary_art]
+    coverage: [global]
+    access_method: web
+    priority: low
+    status: candidate
+    notes: Gallery guide and exhibition source; best for larger art cities.
+
+  - id: beijing-gallery-weekend
+    name: 北京画廊周
+    categories: [art, gallery, exhibition, city_life]
+    coverage: [beijing]
+    access_method: official_site_or_wechat
+    priority: medium
+    status: active
+    notes: Strong signal for Beijing galleries and contemporary art events.
+
+  - id: chi-k11
+    name: K11 / chi K11 art space
+    categories: [art, exhibition, city_life, design]
+    coverage: [shanghai, guangzhou, wuhan, shenyang, national]
+    access_method: official_site_or_wechat
+    priority: medium
+    status: candidate
+    notes: Art, design, and city culture events in K11 spaces.
+
+  - id: west-bund
+    name: 上海西岸文化艺术季 / 西岸美术馆群
+    categories: [art, exhibition, culture, city_life]
+    coverage: [shanghai]
+    access_method: official_site_or_wechat
+    priority: medium
+    status: candidate
+    notes: Shanghai art and culture source; useful when user is in Shanghai.
+
+  - id: power-station-of-art
+    name: 上海当代艺术博物馆 PSA
+    categories: [art, exhibition, culture]
+    coverage: [shanghai]
+    access_method: official_site
+    priority: medium
+    status: active
+    notes: Major Shanghai contemporary art institution.
+
+  - id: long-museum
+    name: 龙美术馆
+    categories: [art, exhibition, culture]
+    coverage: [shanghai, chongqing]
+    access_method: official_site_or_wechat
+    priority: medium
+    status: active
+    notes: Major art institution; check city-specific branches.
+
+  - id: start-museum
+    name: 星美术馆 START Museum
+    categories: [art, exhibition, culture]
+    coverage: [shanghai]
+    access_method: official_site_or_wechat
+    priority: medium
+    status: candidate
+    notes: Shanghai contemporary art institution.
+
+  - id: rockbund-art-museum
+    name: 上海外滩美术馆 RAM
+    categories: [art, exhibition, culture]
+    coverage: [shanghai]
+    access_method: official_site_or_wechat
+    priority: medium
+    status: active
+    notes: Contemporary art source in Shanghai.
+
+  - id: he-art-museum
+    name: 和美术馆
+    categories: [art, exhibition, culture, design]
+    coverage: [foshan, guangzhou, greater_bay_area]
+    access_method: official_site_or_wechat
+    priority: medium
+    status: active
+    notes: Art and design source in the Greater Bay Area.
+
+  - id: ocation-art-space
+    name: OCAT
+    categories: [art, exhibition, culture]
+    coverage: [shenzhen, shanghai, xian, national]
+    access_method: official_site_or_wechat
+    priority: medium
+    status: active
+    notes: Contemporary art institution network; verify active branches and current programs.
+
+  - id: modern-sky
+    name: 摩登天空
+    categories: [music, festival, concert, performance]
+    coverage: [national]
+    access_method: official_site_or_wechat_or_ticketing
+    priority: medium
+    status: active
+    notes: Music festivals and live events; cross-check ticketing status.
+
+  - id: live-nation-cn
+    name: Live Nation China
+    categories: [concert, music, performance]
+    coverage: [national]
+    access_method: official_site_or_ticketing
+    priority: medium
+    status: active
+    notes: Concert source for larger international and domestic shows.
+
+  - id: taihe-live
+    name: 太合音乐 / 音乐现场源
+    categories: [music, livehouse, concert]
+    coverage: [national]
+    access_method: official_site_or_ticketing
+    priority: low
+    status: candidate
+    notes: Music event signal source; verify on ticketing platforms.
+
+  - id: school-live-bar
+    name: School Bar
+    categories: [music, livehouse, city_life]
+    coverage: [beijing]
+    access_method: official_site_or_wechat_or_showstart
+    priority: medium
+    status: candidate
+    notes: Beijing livehouse source; good for small music events.
+
+  - id: ddc
+    name: DDC
+    categories: [music, livehouse, city_life, culture]
+    coverage: [beijing]
+    access_method: official_site_or_wechat_or_showstart
+    priority: medium
+    status: candidate
+    notes: Beijing live music and culture space.
+
+  - id: omni-space
+    name: 疆进酒 OMNI SPACE
+    categories: [music, livehouse, city_life]
+    coverage: [beijing]
+    access_method: official_site_or_showstart
+    priority: medium
+    status: active
+    notes: Beijing livehouse and performance venue.
+
+  - id: blue-note-beijing
+    name: Blue Note Beijing
+    categories: [music, jazz, performance, city_life]
+    coverage: [beijing]
+    access_method: official_site_or_ticketing
+    priority: medium
+    status: active
+    notes: Jazz and music performance source.
+
+  - id: single-read
+    name: 单读
+    categories: [book_club, culture, talk, writing]
+    coverage: [national, online]
+    access_method: official_site_or_wechat
+    priority: medium
+    status: candidate
+    notes: Culture, reading, writing, and talk events.
+
+  - id: lixiangguo
+    name: 理想国
+    categories: [book_club, culture, talk, publishing]
+    coverage: [national, online]
+    access_method: official_site_or_wechat
+    priority: medium
+    status: candidate
+    notes: Publishing and culture event source.
+
+  - id: houlang
+    name: 后浪
+    categories: [book_club, culture, talk, publishing]
+    coverage: [national, online]
+    access_method: official_site_or_wechat
+    priority: medium
+    status: candidate
+    notes: Publishing, culture, and book event source.
+
+  - id: xinjingdian
+    name: 新经典
+    categories: [book_club, culture, talk, publishing]
+    coverage: [national, online]
+    access_method: official_site_or_wechat
+    priority: low
+    status: candidate
+    notes: Book and publishing event source.
+
+  - id: yilin-press
+    name: 译林出版社
+    categories: [book_club, culture, talk, publishing]
+    coverage: [national, online]
+    access_method: official_site_or_wechat
+    priority: low
+    status: candidate
+    notes: Literature and translation-related book events.
+
+  - id: sisyphe-bookstore
+    name: 西西弗书店
+    categories: [book_club, talk, culture, city_life]
+    coverage: [national]
+    access_method: official_site_or_wechat_or_huodongxing
+    priority: medium
+    status: active
+    notes: Bookstore talks and signings; good for lightweight culture events.
+
+  - id: zhongshuge
+    name: 钟书阁
+    categories: [book_club, talk, culture, city_life]
+    coverage: [national]
+    access_method: official_site_or_wechat
+    priority: low
+    status: candidate
+    notes: Bookstore events and city-culture source.
+
+  - id: skp-rendez-vous
+    name: SKP RENDEZ-VOUS
+    categories: [book_club, talk, culture, art, city_life]
+    coverage: [beijing, xian, chengdu]
+    access_method: official_site_or_wechat
+    priority: medium
+    status: candidate
+    notes: Book, culture, art, and lifestyle talks.
+
+  - id: langyuan
+    name: 郎园
+    categories: [market, city_life, culture, art, community]
+    coverage: [beijing]
+    access_method: official_site_or_wechat
+    priority: medium
+    status: candidate
+    notes: Beijing city-life, market, and culture-space events.
+
+  - id: shougang-park
+    name: 首钢园
+    categories: [market, city_life, festival, culture, exhibition]
+    coverage: [beijing]
+    access_method: official_site_or_wechat
+    priority: medium
+    status: candidate
+    notes: Large park/venue for markets, festivals, exhibitions, and lifestyle events.
+
+  - id: sanlitun-taikooli
+    name: 三里屯太古里
+    categories: [city_life, market, pop_up, art, lifestyle]
+    coverage: [beijing]
+    access_method: official_site_or_wechat
+    priority: low
+    status: candidate
+    notes: Lifestyle and pop-up activities; filter commercial noise.
+
+  - id: taikoo-li
+    name: 太古里 / 太古商业空间
+    categories: [city_life, pop_up, market, art, lifestyle]
+    coverage: [beijing, shanghai, chengdu, guangzhou, national]
+    access_method: official_site_or_wechat
+    priority: low
+    status: candidate
+    notes: City lifestyle and pop-up event signals; filter commercial noise.
+
+  - id: aotu-space
+    name: Aotu Space
+    categories: [city_life, art, design, market, workshop]
+    coverage: [beijing]
+    access_method: official_site_or_wechat
+    priority: medium
+    status: candidate
+    notes: Beijing creative space for workshops, design, and small events.
+
+  - id: the-hutong
+    name: The Hutong
+    categories: [city_life, culture, workshop, food, community]
+    coverage: [beijing]
+    access_method: official_site
+    priority: medium
+    status: active
+    notes: Beijing cultural workshops, community events, and lifestyle experiences.
+
+  - id: fruityspace
+    name: Fruityspace
+    categories: [music, screening, city_life, culture]
+    coverage: [beijing]
+    access_method: official_site_or_wechat
+    priority: medium
+    status: candidate
+    notes: Small Beijing culture, music, and screening space.
+
+  - id: yixi
+    name: 一席
+    categories: [talk, culture, learning, public_speaking]
+    coverage: [national, online]
+    access_method: official_site_or_wechat
+    priority: medium
+    status: active
+    notes: Talks and culture/knowledge events; good for personal learning.
+
+  - id: zaodao
+    name: 造就
+    categories: [talk, culture, learning, business]
+    coverage: [national, online]
+    access_method: official_site_or_wechat
+    priority: low
+    status: candidate
+    notes: Talk and knowledge-sharing source; verify current activity.
+
+  - id: yitiao
+    name: 一条
+    categories: [culture, lifestyle, design, art, city_life]
+    coverage: [national, online]
+    access_method: official_site_or_wechat
+    priority: low
+    status: candidate
+    notes: Lifestyle and culture signal source; use mainly for leads.
+
+  - id: xiaohongshu-city
+    name: 小红书城市活动号
+    categories: [city_life, market, exhibition, self_exploration, workshop, food]
+    coverage: [national]
+    access_method: search_index_or_user_share
+    priority: high
+    status: candidate
+    notes: Important lead source for city-life activities; confirm through official pages or multiple signals.
+
+  - id: wechat-public-accounts
+    name: 公众号活动源
+    categories: [frontier_tech, book_club, culture, city_life, self_exploration, art]
+    coverage: [national, online]
+    access_method: user_share_or_search_index
+    priority: high
+    status: candidate
+    notes: Critical source for high-quality niche events; avoid bulk crawling and use user shares or indexed public pages.
